@@ -1,0 +1,5 @@
+pages = list(map(int, input().split()))
+
+for num in pages:
+    if num > 300:
+        print(num, end=" ")

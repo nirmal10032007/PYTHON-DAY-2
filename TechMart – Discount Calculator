@@ -1,0 +1,6 @@
+price = float(input())
+
+discount = price * 10 / 100
+final_price = price - discount
+
+print(final_price)
